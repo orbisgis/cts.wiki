@@ -1,4 +1,4 @@
-To transform a coordinates from one CoordinateReferenceSystem to another you must used the CoordinateTransformationFactory. 
+To transform a coordinate from one CoordinateReferenceSystem to another you must used the CoordinateTransformationFactory. 
 
 Below the method : 
 
