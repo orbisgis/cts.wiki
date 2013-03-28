@@ -2,9 +2,12 @@ To transform a coordinates from one CoordinateReferenceSystem to another you mus
 
 Below the method : 
 
-Give crs1, crs2 be two different CoordinateReferenceSystems
-Set a coordinate as a double[] array representing a geoposition in crs1
-Get the CoordinateOperation methods to transform the input coordinate from crs1 to crs2
+Give crs1, crs2 be two different CoordinateReferenceSystems.
+
+Set a coordinate as a double[] array representing a geoposition in crs1.
+
+Get the CoordinateOperation methods to transform the input coordinate from crs1 to crs2.
+
 
 **Pseudo-code**
 ```
