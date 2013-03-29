@@ -12,7 +12,7 @@ To create a new CoordinateReferenceSystem you must manage a GeodeticCRS. As expr
     - Projection (optional)
         table of projection parameter
 
-This pseudo-code explains how to create a new geographic CoordinateReferenceSystem :
+This pseudo-code explains how to create a new geographic CoordinateReferenceSystem.
 ```
 // Use a pre-defined PrimeMeridian
 
