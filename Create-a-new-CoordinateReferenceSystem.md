@@ -1,19 +1,19 @@
-The tree structure of a GeodeticCRS in this library is as follows :
+To create a new CoordinateReferenceSystem you must manage a GeodeticCRS. As expressed below some objects are mandatory to create a CRS.
 
-    GeodeticDatum (mandatory)
-        Identifier (mandatory)
-        PrimeMeridian (mandatory)
-        Ellipsoid (mandatory)
+    - GeodeticDatum (mandatory)
+    - Identifier (mandatory)
+    - PrimeMeridian (mandatory)
+    - Ellipsoid (mandatory)
         Definition of transformations towards other Datums (optional)
         (a standard burs-wolf transformation to wgs84 can be added)
-    CoordinateSystem (mandatory)
+    - CoordinateSystem (mandatory)
         Ordered list of Axis
         Ordered list of Units
-    Projection (optional)
+    - Projection (optional)
         table of projection parameter
 
-Ex. create a new geographic CoordinateReferenceSystem :
-
+This pseudo-code explains how to create a new geographic CoordinateReferenceSystem :
+```
 // Use a pre-defined PrimeMeridian
 
 PrimeMeridian pm = PrimeMeridian.GREENWICH
@@ -45,3 +45,4 @@ gd.setDefaultToWGS84Operation(SevenParameterTransformation
 // Create your Geographic Coordinate Reference System based on this datum
 
 CoordinateReferenceSystem crs1 = new Geographic3DCRS("MyCRSname", gd, Geographic3DCRS.LATLONH_DDM_CS);
+```
