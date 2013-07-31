@@ -24,3 +24,5 @@ if (coordOps.size() != 0) {
     }
 }
 ```
+
+**Note :** The createCoordinateOperations cannot take VerticalCRS in its arguments. To perform a transformation between two VerticalCRS, you must use CompoundCRS ans three-dimensional coordinate. In most cases, transformation between VerticalCRS uses grids that need planimetric coordinates and thus required CompoundCRS anyway.
