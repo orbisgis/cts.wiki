@@ -1,4 +1,4 @@
-The easier way to create a CoordinateReferenceSystem is to deifned it as a Well-Known Text and to ask CTS to read it to create the corresponding Coordinate Reference System.
+The easiest way to create a CoordinateReferenceSystem is to deifned it as a Well-Known Text and to ask CTS to read it to create the corresponding Coordinate Reference System.
 
 This pseudo-code explains how to create a new geographic CoordinateReferenceSystem.
 ```
@@ -85,3 +85,5 @@ NB7: The name must be correctly written to be recognize [here] (https://github.c
 NB8: The direction accepted are : SOUTH, NORTH, EAST, WEST, UP, DOWN and OTHER. All unrecognized will be interpreted as OTHER.
 
 * **AUTHORITY**[registryName (mandatory), registryKey (mandatory)]
+
+NB9: **WARNING** CTS often try to get a component only by its authority, without checking the other argument in the node, so **DO NOT USE** AUTHORITY nodes if you are not sure that this authority correpsond to the component you want to define.
