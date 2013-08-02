@@ -2,8 +2,8 @@ The easiest way to create a CoordinateReferenceSystem is to deifned it as a Well
 
 This pseudo-code explains how to create a new geographic CoordinateReferenceSystem.
 ```
-// Create a new CRSFactory that is necessary to create a CRS without definig one by one all its components
-public static CRSFactory cRSFactory;
+// Create a new CRSFactory, this is necessary to create a CRS without definig all its components one by one
+CRSFactory cRSFactory = new CRSFactory();
 
 // The Well-Known Text describing the desired Coordinate Reference System
 // The \n and spaces are unnecessary but contribute to make the WKT clearer
