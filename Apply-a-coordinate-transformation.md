@@ -11,7 +11,7 @@ Get the CoordinateOperation methods to transform the input coordinate from crs1 
 
 **Pseudo-code**
 ```
-List<CoordinateOperation> coordOps = CoordinateTransformationFactory.createCoordinateOperations(crs1,crs2);
+List<CoordinateOperation> coordOps = CoordinateOperationFactory.createCoordinateOperations(crs1,crs2);
 
 // Note that we get a List and not a single CoordinateTransformation, because several methods may exist to
 // transform a position from crs1 to crs2
