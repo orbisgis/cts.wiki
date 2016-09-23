@@ -14,4 +14,4 @@ registryManager.addRegistry(new EPSGRegistry());
 CoordinateReferenceSystem crs = cRSFactory.getCRS("EPSG:4326");
 ```
 
-The registries used by CTS can be found [here] (https://github.com/irstv/CTS/tree/master/src/main/resources/org/cts/registry).
+The registries used by CTS can be found [here] (https://github.com/orbisgis/CTS/tree/master/src/main/resources/org/cts/registry).
